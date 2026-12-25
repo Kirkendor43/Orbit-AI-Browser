@@ -4,6 +4,16 @@ Orbit is a Windows x64 desktop browser for using several AI chats side by side.
 Each pane has its own address bar and navigation. Switch between columns, rows
 and a grid, or use Control to share a prompt with selected chats.
 
+## Screenshots
+
+**Two-pane launchpad** · Choose a different AI or enter a web address in each pane.
+
+[![Two Orbit launchpads side by side with independent address bars and AI shortcuts](screenshots/launchpad.png)](screenshots/launchpad.png)
+
+**Nine-pane grid** · Arrange nine views in three rows and three columns.
+
+[![Nine color-coded Orbit panes in a three-by-three grid](screenshots/grid.png)](screenshots/grid.png)
+
 ## Build on Windows
 
 1. Use 64-bit Windows with .NET Framework 4.8 and the [Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
