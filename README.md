@@ -14,6 +14,10 @@ and a grid, or use Control to share a prompt with selected chats.
 
 [![Nine color-coded Orbit panes in a three-by-three grid](screenshots/grid.png)](screenshots/grid.png)
 
+**Nine columns with Master Control** · View nine panes side by side and use the shared prompt box to send a message to selected chats.
+
+[![Nine Orbit launchpads in columns above the Master Control panel and shared prompt box](screenshots/columns.png)](screenshots/columns.png)
+
 ## Build on Windows
 
 1. Use 64-bit Windows with .NET Framework 4.8 and the [Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
