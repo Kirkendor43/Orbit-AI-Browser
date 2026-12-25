@@ -1,0 +1,15 @@
+*.exe
+*.dll
+*.log
+*.nupkg
+*.pdb
+.env
+.vs/
+bin/
+obj/
+models/
+Browser/
+Test/
+action.txt
+group.txt
+*results.txt
